@@ -1,0 +1,27 @@
+{
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "description": "[![hexlet-check](https://github.com/alexfamous88/qa-auto-engineer-javascript-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/alexfamous88/qa-auto-engineer-javascript-project-44/actions)",
+  "homepage": "https://github.com/alexfamous88/qa-auto-engineer-javascript-project-44#readme",
+  "bugs": {
+    "url": "https://github.com/alexfamous88/qa-auto-engineer-javascript-project-44/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexfamous88/qa-auto-engineer-javascript-project-44.git"
+  },
+  "license": "ISC",
+  "author": "alexkrav88",
+  "type": "module",
+  "main": "bin/brain-games.js",
+  "bin": {
+  "brain-games": "bin/brain-games.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0"
+  }
+}
