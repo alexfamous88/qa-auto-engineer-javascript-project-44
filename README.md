@@ -23,6 +23,8 @@ cd qa-auto-engineer-javascript-project-44
 ## Использование
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+ 
+[Посмотреть демо-запись игры brain-even](https://asciinema.org/a/KHyDnQoXqWw9dMj0)
 
 ---
 

@@ -15,13 +15,15 @@
   "type": "module",
   "main": "bin/brain-games.js",
   "bin": {
-  "brain-games": "bin/brain-games.js"
+    "brain-games": "bin/brain-games.js",
+    "brain-even": "bin/brain-even.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "dependencies": {
+  "devDependencies": {
     "oxfmt": "^0.84.0",
-    "oxlint": "^1.99.0"
+    "oxlint": "^1.99.0",
+    "readline-sync": "^1.4.10"
   }
 }

@@ -7,3 +7,11 @@ brain-games:
 publish:
 	npm publish --dry-run
 
+lint:
+	npx oxlint && npx oxfmt --check
+
+lint-fix:
+	npx oxfmt && npx oxlint --fix
+
+brain-even:
+	node bin/brain-even.js
